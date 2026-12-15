@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" role="img" aria-labelledby="t">
+<title id="t">Thiago Angelim, SRE. Gráfico de monitoramento: um alerta dispara, o self-healing age e o serviço volta ao normal.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.cortina{transform:translateX(840px);animation:varre 18s linear infinite}
+@keyframes varre{0%{transform:translateX(0)}36%,100%{transform:translateX(840px)}}
+@media (prefers-reduced-motion:reduce){.cortina{animation:none}}
+</style>
+<defs>
+<clipPath id="area"><rect x="30" y="112" width="820" height="150"/></clipPath>
+<clipPath id="acima"><rect x="0" y="100" width="880" height="96"/></clipPath>
+<clipPath id="abaixo"><rect x="0" y="196" width="880" height="90"/></clipPath>
+</defs>
+<rect width="880" height="290" rx="14" fill="#eaf3f2"/>
+<text x="40" y="66" font-size="44" font-weight="700" letter-spacing="-1" fill="#12303a">Thiago Angelim</text>
+<text x="40" y="98" font-size="20" fill="#48656d">SRE: observabilidade, automação e self-healing</text>
+<g clip-path="url(#area)">
+<path d="M40 236.2 L48 234.5 L56 239.5 L64 233.7 L72 238.4 L80 236.7 L88 233.6 L96 238.1 L104 233.4 L112 237.3 L120 233.7 L128 233.9 L136 237.2 L144 241.3 L152 234.2 L160 235.2 L168 239.3 L176 242.5 L184 238.8 L192 237.0 L200 242.8 L208 233.5 L216 241.6 L224 235.9 L232 234.4 L240 234.2 L248 236.1 L256 241.2 L264 234.8 L272 238.8 L280 239.4 L288 236.7 L296 229.1 L304 211.8 L312 199.3 L320 188.3 L328 180.5 L336 165.5 L344 156.1 L352 158.9 L360 157.5 L368 156.0 L376 160.9 L384 160.0 L392 155.4 L400 158.7 L408 158.3 L416 161.8 L424 160.3 L432 155.9 L440 162.8 L448 154.2 L456 157.2 L464 160.6 L472 154.5 L480 157.9 L488 155.3 L496 167.3 L504 177.1 L512 186.4 L520 201.8 L528 208.5 L536 223.5 L544 231.3 L552 236.8 L560 237.6 L568 241.4 L576 242.4 L584 237.7 L592 239.6 L600 233.6 L608 240.0 L616 239.5 L624 242.9 L632 241.2 L640 235.8 L648 236.9 L656 239.7 L664 233.2 L672 237.6 L680 234.7 L688 234.2 L696 233.6 L704 240.7 L712 234.3 L720 235.5 L728 236.9 L736 241.7 L744 233.8 L752 237.5 L760 238.5 L768 241.8 L776 241.2 L784 241.6 L792 235.8 L800 237.2 L808 236.6 L816 241.8 L824 242.6 L832 234.5 L840 234.8" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#0b7d6b" clip-path="url(#abaixo)"/>
+<path d="M40 236.2 L48 234.5 L56 239.5 L64 233.7 L72 238.4 L80 236.7 L88 233.6 L96 238.1 L104 233.4 L112 237.3 L120 233.7 L128 233.9 L136 237.2 L144 241.3 L152 234.2 L160 235.2 L168 239.3 L176 242.5 L184 238.8 L192 237.0 L200 242.8 L208 233.5 L216 241.6 L224 235.9 L232 234.4 L240 234.2 L248 236.1 L256 241.2 L264 234.8 L272 238.8 L280 239.4 L288 236.7 L296 229.1 L304 211.8 L312 199.3 L320 188.3 L328 180.5 L336 165.5 L344 156.1 L352 158.9 L360 157.5 L368 156.0 L376 160.9 L384 160.0 L392 155.4 L400 158.7 L408 158.3 L416 161.8 L424 160.3 L432 155.9 L440 162.8 L448 154.2 L456 157.2 L464 160.6 L472 154.5 L480 157.9 L488 155.3 L496 167.3 L504 177.1 L512 186.4 L520 201.8 L528 208.5 L536 223.5 L544 231.3 L552 236.8 L560 237.6 L568 241.4 L576 242.4 L584 237.7 L592 239.6 L600 233.6 L608 240.0 L616 239.5 L624 242.9 L632 241.2 L640 235.8 L648 236.9 L656 239.7 L664 233.2 L672 237.6 L680 234.7 L688 234.2 L696 233.6 L704 240.7 L712 234.3 L720 235.5 L728 236.9 L736 241.7 L744 233.8 L752 237.5 L760 238.5 L768 241.8 L776 241.2 L784 241.6 L792 235.8 L800 237.2 L808 236.6 L816 241.8 L824 242.6 L832 234.5 L840 234.8" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#bd4a0c" clip-path="url(#acima)"/>
+<g font-size="18" font-weight="600">
+<text x="306" y="138" text-anchor="end" fill="#bd4a0c">alerta</text>
+<text x="410" y="138" text-anchor="middle" fill="#bd4a0c">self-healing</text>
+<text x="572" y="184" fill="#0b7d6b">normalizado</text>
+</g>
+<g class="cortina">
+<rect x="30" y="112" width="840" height="156" fill="#eaf3f2"/>
+<path d="M30 120V256" stroke="#0b7d6b" stroke-width="2" opacity=".55"/>
+</g>
+</g>
+<path d="M40 196H840" stroke="#48656d" stroke-width="1.5" stroke-dasharray="3 7" opacity=".7"/>
+</svg>

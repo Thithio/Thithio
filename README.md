@@ -1,28 +1,67 @@
-# Thiago Angelim
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
+  <img src="assets/banner-claro.svg" width="100%" alt="Thiago Angelim, SRE: observabilidade, automação e self-healing. Gráfico em que um alerta dispara, o self-healing age e o serviço volta ao normal.">
+</picture>
 
-Analista de Infraestrutura (SRE) na UNIFOR, em Fortaleza. Trabalho com observabilidade e automação no ambiente de produção da universidade: Zabbix com cerca de 1.000 hosts, roteamento de alertas por time, painéis de SLA e uma esteira de self-healing com Zabbix, Ansible Event-Driven Automation e a API do VMware vCenter.
+Sou Analista de Infraestrutura na UNIFOR, em Fortaleza. Administro o Zabbix da universidade, com cerca de 1.600 hosts, e automatizo o que dá para tirar da mão de alguém às 3 da manhã.
 
-Último semestre de Engenharia de Computação (formatura em dezembro de 2026). O TCC estuda self-healing em sistemas distribuídos.
+O gráfico acima resume meu TCC em Engenharia de Computação: uma esteira em que o Zabbix detecta a falha, o Ansible Event-Driven decide o que fazer e o serviço volta sem esperar o plantão.
 
-## Stack
+## O que já publiquei
 
-- Observabilidade: Zabbix, Grafana, OpenSearch
-- Automação e IaC: Ansible (incluindo EDA), Terraform, GitLab CI, Bash
-- Plataformas: Linux, VMware vSphere, OpenShift/OKD, Docker
-- Código: Python (Flask, automações), SQL, Oracle
+**Kubernetes e GitOps**
+- [ansible-argocd-repourl-migration](https://github.com/Thithio/ansible-argocd-repourl-migration): troca o repositório de origem das aplicações do Argo CD, uma por vez, e desfaz sozinho se falhar.
+- [k3s-gitops-vps](https://github.com/Thithio/k3s-gitops-vps): sobe uma aplicação numa VPS com tudo no Git, usando OpenTofu, Ansible, k3s e Argo CD.
 
-## Repositórios em destaque
+**Rede e monitoramento**
+- [ansible-snmpv3-switches](https://github.com/Thithio/ansible-snmpv3-switches): mantém SNMPv3 e traps em switches Cisco e Huawei, verificando antes de aplicar.
+- [zabbix-switchs-discovery-scripts](https://github.com/Thithio/zabbix-switchs-discovery-scripts): descobre switches por SNMP e cadastra no Zabbix pela API.
 
-- [ansible-snmpv3-switches](https://github.com/Thithio/ansible-snmpv3-switches): Ansible que mantém SNMPv3 e trap em switches Cisco e Huawei, verificando antes de aplicar.
-- [k3s-gitops-vps](https://github.com/Thithio/k3s-gitops-vps): template de VPS com tudo no Git, com OpenTofu, Ansible, k3s e Argo CD.
-- [zabbix-switchs-discovery-scripts](https://github.com/Thithio/zabbix-switchs-discovery-scripts): descoberta de switches Cisco e Huawei por SNMP e cadastro automático no Zabbix pela API.
-- [pdf-to-obsidian-notes](https://github.com/Thithio/pdf-to-obsidian-notes): transforma um PDF grande com marcadores numa pasta de notas Markdown, sem chamada de LLM.
+**Fora do plantão**
+- [gh900-quest](https://github.com/Thithio/gh900-quest): jogo de estudo para a certificação GitHub Foundations. [Dá para jogar no navegador](https://thithio.github.io/gh900-quest/).
+- [pdf-to-obsidian-notes](https://github.com/Thithio/pdf-to-obsidian-notes): transforma um PDF enorme numa pasta de notas Markdown, sem LLM.
+- [3D_Calculator](https://github.com/Thithio/3D_Calculator): calcula quanto custa uma impressão 3D, contando filamento, energia e desgaste da máquina.
 
-## Outros projetos
+## Com o que trabalho
 
-- [gh900-quest](https://github.com/Thithio/gh900-quest): estudo gamificado para a certificação GitHub Foundations, com [site no ar](https://thithio.github.io/gh900-quest/).
-- [3D_Calculator](https://github.com/Thithio/3D_Calculator): calculadora de custo de impressão 3D (filamento, energia e desgaste da máquina).
+**Observar**
 
-## Contato
+<p>
+  <img src="assets/icones/zabbix.svg" width="52" height="52" alt="Zabbix" title="Zabbix">
+  <img src="assets/icones/grafana.svg" width="52" height="52" alt="Grafana" title="Grafana">
+  <img src="assets/icones/opensearch.svg" width="52" height="52" alt="OpenSearch" title="OpenSearch">
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/thiago-angelim)
+**Automatizar**
+
+<p>
+  <img src="assets/icones/ansible.svg" width="52" height="52" alt="Ansible" title="Ansible">
+  <img src="assets/icones/terraform.svg" width="52" height="52" alt="Terraform" title="Terraform">
+  <img src="assets/icones/gitlab.svg" width="52" height="52" alt="GitLab CI" title="GitLab CI">
+</p>
+
+**Operar**
+
+<p>
+  <img src="assets/icones/linux.svg" width="52" height="52" alt="Linux" title="Linux">
+  <img src="assets/icones/vmware.svg" width="52" height="52" alt="VMware vSphere" title="VMware vSphere">
+  <img src="assets/icones/kubernetes.svg" width="52" height="52" alt="Kubernetes" title="Kubernetes">
+  <img src="assets/icones/openshift.svg" width="52" height="52" alt="OpenShift" title="OpenShift">
+  <img src="assets/icones/docker.svg" width="52" height="52" alt="Docker" title="Docker">
+</p>
+
+**Programar**
+
+<p>
+  <img src="assets/icones/python.svg" width="52" height="52" alt="Python" title="Python">
+  <img src="assets/icones/bash.svg" width="52" height="52" alt="Bash" title="Bash">
+</p>
+
+## Atividade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atividade-escuro.svg">
+  <img src="assets/atividade-claro.svg" width="100%" alt="Contribuições por dia no GitHub nos últimos 90 dias">
+</picture>
+
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/thiago-angelim).
